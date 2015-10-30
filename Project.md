@@ -1,1 +1,1 @@
-At the moment, progress and roadmap are tracked with a simple Kanban board at [Taiga NTPPlot Project](https://tree.taiga.io/project/erikkugel-ntpplot/kanban)
+At the moment, progress and roadmap are tracked with a simple Kanban board at [Taiga NTPPlot Project](https://tree.taiga.io/project/erikkugel-ntpplot/kanban). There's [GitHub integration](https://taiga.io/support/github-integration/), so you can tag your commits and Taiga will know!
